@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import PdfEditor from './components/PdfEditor'
 
 export default function App() {
@@ -9,6 +10,7 @@ export default function App() {
       </header>
 
       <PdfEditor />
+      <Analytics />
     </div>
   )
 }
